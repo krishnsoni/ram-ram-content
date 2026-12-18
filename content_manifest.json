@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "bhajans_version": 3,
+  "bhajans_version": 4,
   "vrats_version": 0,
   "bhajans_url": "bhajans_catalog.json",
   "vrats_url": "vrats_catalog.json",
-  "bhajan_count": 412,
-  "updated": "2026-12-10"
+  "bhajan_count": 394,
+  "updated": "2026-12-18"
 }
