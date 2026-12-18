@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "fields": {
+    "id": "required, unique, never change it",
+    "titleHi": "required, Devanagari title",
+    "titleHinglish": "required, Roman-letter title",
+    "subtitleHi": "optional",
+    "subtitleEn": "optional",
+    "audioUrl": "required, https MP3 address or a path relative to this file",
+    "durationSec": "optional, length in seconds",
+    "tags": "optional, list of extra search words"
+  },
+  "tracks": []
+}
